@@ -1,0 +1,189 @@
+[
+  {
+    "url": "/free-vpn/recommendations-2026.html",
+    "htmlPath": "free-vpn/recommendations-2026.html",
+    "parent": "/free-vpn/",
+    "name": "2026 免费 VPN 推荐与比较",
+    "priority": "S",
+    "hanCount": 12452,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/free-vpn/vpn-vs-airport.html",
+    "htmlPath": "free-vpn/vpn-vs-airport.html",
+    "parent": "/free-vpn/",
+    "name": "VPN 与机场代理的本质区别",
+    "priority": "S",
+    "hanCount": 14331,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/reviews/gsy.html",
+    "htmlPath": "reviews/gsy.html",
+    "parent": "/airport/",
+    "name": "光速云机场深度评测",
+    "priority": "S",
+    "hanCount": 12563,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/comparisons/",
+    "htmlPath": "comparisons/index.html",
+    "parent": "/airport/",
+    "name": "重点机场品牌横向对比",
+    "priority": "S",
+    "hanCount": 12468,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/free-vpn/security-privacy-risks.html",
+    "htmlPath": "free-vpn/security-privacy-risks.html",
+    "parent": "/free-vpn/",
+    "name": "免费 VPN 安全性与隐私风险",
+    "priority": "A",
+    "hanCount": 12134,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/free-vpn/free-vs-paid.html",
+    "htmlPath": "free-vpn/free-vs-paid.html",
+    "parent": "/free-vpn/",
+    "name": "免费 VPN 与付费 VPN 区别",
+    "priority": "A",
+    "hanCount": 12009,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/free-vpn/platforms.html",
+    "htmlPath": "free-vpn/platforms.html",
+    "parent": "/free-vpn/",
+    "name": "各平台免费 VPN 选择指南",
+    "priority": "A",
+    "hanCount": 12734,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/pricing/gsy.html",
+    "htmlPath": "pricing/gsy.html",
+    "parent": "/pricing/",
+    "name": "光速云套餐价格指南",
+    "priority": "A",
+    "hanCount": 12128,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/risk/",
+    "htmlPath": "risk/index.html",
+    "parent": "/airport/",
+    "name": "机场风险情报与避坑指南",
+    "priority": "A",
+    "hanCount": 12194,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/troubleshooting/",
+    "htmlPath": "troubleshooting/index.html",
+    "parent": "/tutorials/",
+    "name": "代理连接故障诊断中心",
+    "priority": "A",
+    "hanCount": 12156,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/network/",
+    "htmlPath": "network/index.html",
+    "parent": "/knowledge/",
+    "name": "代理协议原理与底层架构",
+    "priority": "A",
+    "hanCount": 14300,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/windows.html",
+    "htmlPath": "clients/windows.html",
+    "parent": "/clients/",
+    "name": "Windows 代理客户端指南",
+    "priority": "A",
+    "hanCount": 12395,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/android.html",
+    "htmlPath": "clients/android.html",
+    "parent": "/clients/",
+    "name": "Android 代理客户端指南",
+    "priority": "A",
+    "hanCount": 12259,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/ios.html",
+    "htmlPath": "clients/ios.html",
+    "parent": "/clients/",
+    "name": "iOS / iPadOS 代理客户端指南",
+    "priority": "A",
+    "hanCount": 12348,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/macos.html",
+    "htmlPath": "clients/macos.html",
+    "parent": "/clients/",
+    "name": "macOS 代理客户端指南",
+    "priority": "B",
+    "hanCount": 12054,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/linux.html",
+    "htmlPath": "clients/linux.html",
+    "parent": "/clients/",
+    "name": "Linux 代理客户端指南",
+    "priority": "B",
+    "hanCount": 12108,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/openwrt.html",
+    "htmlPath": "clients/openwrt.html",
+    "parent": "/clients/",
+    "name": "OpenWrt 软路由代理指南",
+    "priority": "B",
+    "hanCount": 12194,
+    "hasTopicMarker": true,
+    "gap": 0,
+    "passed": true
+  }
+]

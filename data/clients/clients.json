@@ -1,0 +1,711 @@
+[
+  {
+    "client_id": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "slug": "clash-verge-rev",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "subscription_formats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "maintenance_warning": null,
+    "summary": "基于 Mihomo 内核的跨平台桌面代理客户端，支持订阅管理、规则分流、TUN 模式，兼顾新手与进阶用户；macOS 提供 Intel 与 Apple Silicon 对应架构安装包。"
+  },
+  {
+    "client_id": "v2rayn",
+    "name": "v2rayN",
+    "slug": "v2rayn",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "Xray",
+      "sing-box",
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "Socks"
+    ],
+    "subscription_formats": [
+      "V2Ray / Xray 订阅",
+      "Base64",
+      "sing-box JSON",
+      "Clash YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/2dust/v2rayN",
+    "maintenance_warning": null,
+    "summary": "支持 Xray、sing-box 等多核心的桌面代理客户端，适合多协议切换与精细化节点管理。"
+  },
+  {
+    "client_id": "flclash",
+    "name": "FlClash",
+    "slug": "flclash",
+    "platforms": [
+      "Windows",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/chen08209/FlClash",
+    "maintenance_warning": null,
+    "summary": "基于 Mihomo 内核的跨平台规则分流客户端，界面简洁，提供 Windows、Android、macOS（含双架构）及多种 Linux 安装包。"
+  },
+  {
+    "client_id": "clash-nyanpasu",
+    "name": "Clash Nyanpasu",
+    "slug": "clash-nyanpasu",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "Mihomo",
+      "Clash"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/libnyanyan/clash-nyanpasu",
+    "maintenance_warning": null,
+    "summary": "多内核 Clash 图形界面客户端，侧重配置增强、订阅与多核心管理。"
+  },
+  {
+    "client_id": "hiddify",
+    "name": "Hiddify",
+    "slug": "hiddify",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "subscription_formats": [
+      "sing-box JSON",
+      "Clash YAML",
+      "Base64",
+      "多种订阅格式"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/hiddify/hiddify-app",
+    "maintenance_warning": null,
+    "summary": "全平台多协议代理客户端，支持自动节点选择、远程配置与多种订阅格式，上手门槛低。"
+  },
+  {
+    "client_id": "karing",
+    "name": "Karing",
+    "slug": "karing",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "sing-box JSON",
+      "Clash YAML",
+      "Base64",
+      "多种订阅格式"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/KaringX/karing",
+    "maintenance_warning": null,
+    "summary": "sing-box 系跨平台客户端，支持多订阅整合与规则分流，面向新手提供较简洁的配置方式（iOS 亦可通过 App Store 获取）。"
+  },
+  {
+    "client_id": "clash-mi",
+    "name": "Clash Mi",
+    "slug": "clash-mi",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/KaringX/clashmi",
+    "maintenance_warning": null,
+    "summary": "基于 Mihomo 内核的多平台图形客户端，支持标准 Clash YAML 配置与跨平台同步使用（iOS 亦可通过 App Store 获取）。"
+  },
+  {
+    "client_id": "mihomo-party",
+    "name": "Mihomo Party",
+    "slug": "mihomo-party",
+    "platforms": [
+      "Windows"
+    ],
+    "kernels": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/mihomo-party-org/mihomo-party",
+    "maintenance_warning": "应单独关注项目维护状态，不宜未经核实就标为持续更新的首选客户端。",
+    "summary": "基于 Mihomo 内核的配置与分流管理客户端，适合历史教程参考与配置迁移场景。"
+  },
+  {
+    "client_id": "v2rayng",
+    "name": "v2rayNG",
+    "slug": "v2rayng",
+    "platforms": [
+      "Android"
+    ],
+    "kernels": [
+      "Xray"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "V2Ray / Xray 订阅",
+      "Base64",
+      "单节点分享链接"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/2dust/v2rayNG",
+    "maintenance_warning": null,
+    "summary": "Android 平台主流 Xray 系协议客户端，支持单节点链接扫描与标准订阅导入。"
+  },
+  {
+    "client_id": "clash-meta-for-android",
+    "name": "Clash Meta for Android",
+    "slug": "clash-meta-for-android",
+    "platforms": [
+      "Android"
+    ],
+    "kernels": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "maintenance_warning": null,
+    "summary": "Android 平台 Mihomo 系规则代理客户端，支持标准 Clash 配置文件与策略组切换。"
+  },
+  {
+    "client_id": "nekobox-for-android",
+    "name": "NekoBox for Android",
+    "slug": "nekobox-for-android",
+    "platforms": [
+      "Android"
+    ],
+    "kernels": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "subscription_formats": [
+      "Base64",
+      "sing-box JSON",
+      "Clash YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "maintenance_warning": "官方项目已提示维护资源有限，且特别警告不要使用其名称下已被第三方控制的 Google Play 版本。",
+    "summary": "sing-box 系 Android 客户端，功能丰富，适合有一定配置基础的用户。"
+  },
+  {
+    "client_id": "sing-box-official",
+    "name": "sing-box（SFA / SFI / SFM / Desktop）",
+    "slug": "sing-box-official",
+    "platforms": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "kernels": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "subscription_formats": [
+      "原生 sing-box JSON"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "官方文档",
+    "official_url": "https://sing-box.sagernet.org/",
+    "maintenance_warning": null,
+    "summary": "官方 sing-box 图形客户端家族（含 Android SFA、iOS SFI、macOS SFM 及桌面端），适合原生 sing-box JSON 配置。"
+  },
+  {
+    "client_id": "shadowrocket",
+    "name": "Shadowrocket（小火箭）",
+    "slug": "shadowrocket",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "自研闭源内核"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "SSR"
+    ],
+    "subscription_formats": [
+      "Base64",
+      "Clash YAML",
+      "单节点链接"
+    ],
+    "pricing_type": "付费应用",
+    "official_repo_type": "App Store",
+    "official_url": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "maintenance_warning": "美区等海外 App Store 显示为付费应用，实际售价与上架情况以所属区为准（国区未上架）。",
+    "summary": "iOS / iPadOS 广泛使用的规则代理客户端，支持订阅管理、流量统计与请求查看。"
+  },
+  {
+    "client_id": "stash",
+    "name": "Stash",
+    "slug": "stash",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "Clash兼容内核"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML"
+    ],
+    "pricing_type": "付费应用",
+    "official_repo_type": "App Store",
+    "official_url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "maintenance_warning": "海外 App Store 付费应用，实际售价以上架地区为准。",
+    "summary": "iOS 平台兼容 Clash 风格规则配置的代理客户端，支持策略组与配置覆写功能。"
+  },
+  {
+    "client_id": "quantumult-x",
+    "name": "Quantumult X（圈 X）",
+    "slug": "quantumult-x",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "自研闭源内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "SSR",
+      "VLESS"
+    ],
+    "subscription_formats": [
+      "Quantumult X 订阅",
+      "部分机场转换订阅"
+    ],
+    "pricing_type": "付费应用",
+    "official_repo_type": "App Store",
+    "official_url": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "maintenance_warning": "海外 App Store 付费应用，实际售价以上架地区为准。",
+    "summary": "iOS 进阶网络代理工具，支持规则分流、请求重写、脚本扩展与 DNS 自定义。"
+  },
+  {
+    "client_id": "surge-5",
+    "name": "Surge 5",
+    "slug": "surge-5",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "自研闭源内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "Socks5"
+    ],
+    "subscription_formats": [
+      "Surge 配置"
+    ],
+    "pricing_type": "付费应用",
+    "official_repo_type": "App Store",
+    "official_url": "https://apps.apple.com/us/app/surge-5/id1442620678",
+    "maintenance_warning": "包含应用内购买，实际授权价格以所属 App Store 地区为准。",
+    "summary": "iOS 平台高级网络代理与调试工具，侧重精细规则、流量分析与网络诊断。"
+  },
+  {
+    "client_id": "surge-mac",
+    "name": "Surge Mac",
+    "slug": "surge-mac",
+    "platforms": [
+      "macOS"
+    ],
+    "kernels": [
+      "自研闭源内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "Socks5"
+    ],
+    "subscription_formats": [
+      "Surge 配置"
+    ],
+    "pricing_type": "付费应用",
+    "official_repo_type": "官网",
+    "official_url": "https://nssurge.com/",
+    "maintenance_warning": "商业付费授权软件，需通过官网购买许可证。",
+    "summary": "macOS 高级网络代理、规则控制与网络抓包调试工具。"
+  },
+  {
+    "client_id": "streisand",
+    "name": "Streisand",
+    "slug": "streisand",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "Xray/sing-box兼容"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Hysteria"
+    ],
+    "subscription_formats": [
+      "Base64",
+      "单节点链接"
+    ],
+    "pricing_type": "开源/含内购",
+    "official_repo_type": "App Store",
+    "official_url": "待核实",
+    "maintenance_warning": "实际免费/内购状态及上架情况以用户所属 App Store 地区为准。",
+    "summary": "iOS 代理客户端，支持 VLESS、VMess、Trojan、Hysteria 等主流协议。"
+  },
+  {
+    "client_id": "potatso",
+    "name": "Potatso",
+    "slug": "potatso",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "自研内核"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "SSR",
+      "SOCKS",
+      "HTTP(S)"
+    ],
+    "subscription_formats": [
+      "单节点链接",
+      "基础订阅"
+    ],
+    "pricing_type": "开源/含内购",
+    "official_repo_type": "App Store",
+    "official_url": "待核实",
+    "maintenance_warning": "实际售价与功能限制以所属 App Store 地区为准。",
+    "summary": "iOS 轻量级代理工具，支持 Shadowsocks、SSR、SOCKS 与 HTTP(S)。"
+  },
+  {
+    "client_id": "oneclick",
+    "name": "OneClick",
+    "slug": "oneclick",
+    "platforms": [
+      "iOS"
+    ],
+    "kernels": [
+      "自研内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Shadowsocks",
+      "Trojan"
+    ],
+    "subscription_formats": [
+      "Base64 订阅链接"
+    ],
+    "pricing_type": "开源/含内购",
+    "official_repo_type": "App Store",
+    "official_url": "待核实",
+    "maintenance_warning": "实际上架地区与收费政策以 App Store 为准。",
+    "summary": "iOS 端代理客户端，支持 VMess、Shadowsocks、Trojan 与订阅链接导入。"
+  },
+  {
+    "client_id": "v2raya",
+    "name": "v2rayA",
+    "slug": "v2raya",
+    "platforms": [
+      "Linux",
+      "OpenWrt"
+    ],
+    "kernels": [
+      "Xray",
+      "v2ray-core"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "subscription_formats": [
+      "Base64",
+      "V2Ray 订阅"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/v2rayA/v2rayA",
+    "maintenance_warning": null,
+    "summary": "提供 Web 控制界面的透明代理客户端，适合无桌面环境的 Linux 主机、服务器及部分 Linux 路由网关。"
+  },
+  {
+    "client_id": "openclash",
+    "name": "OpenClash",
+    "slug": "openclash",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "kernels": [
+      "Mihomo",
+      "Clash"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/vernesong/OpenClash",
+    "maintenance_warning": "安装前需确认 OpenWrt 版本、CPU 架构及防火墙依赖。",
+    "summary": "OpenWrt 软路由生态中常用的 Clash/Mihomo 规则代理插件，支持订阅管理与透明代理。"
+  },
+  {
+    "client_id": "passwall2",
+    "name": "PassWall2",
+    "slug": "passwall2",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "kernels": [
+      "Xray",
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Base64",
+      "sing-box",
+      "多节点订阅"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/xiaorouji/openwrt-passwall2",
+    "maintenance_warning": "安装前需确认 OpenWrt 版本、CPU 架构与包管理器依赖。",
+    "summary": "基于 Xray、sing-box 等核心的 OpenWrt 代理插件，支持节点管理、透明代理与访问控制。"
+  },
+  {
+    "client_id": "nikki",
+    "name": "Nikki",
+    "slug": "nikki",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "kernels": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "Clash YAML",
+      "Mihomo YAML"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "maintenance_warning": "Nikki 项目明确要求 OpenWrt 24.10 及以上版本。",
+    "summary": "面向新版 OpenWrt 的 Mihomo 透明代理与策略管理插件。"
+  },
+  {
+    "client_id": "homeproxy",
+    "name": "HomeProxy",
+    "slug": "homeproxy",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "kernels": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "subscription_formats": [
+      "sing-box 配置",
+      "节点订阅"
+    ],
+    "pricing_type": "免费开源",
+    "official_repo_type": "GitHub",
+    "official_url": "https://github.com/immortalwrt/homeproxy",
+    "maintenance_warning": "安装前需确认 OpenWrt / ImmortalWrt 版本与防火墙4（nftables）支持。",
+    "summary": "基于 sing-box 的 OpenWrt 路由透明代理管理插件。"
+  }
+]

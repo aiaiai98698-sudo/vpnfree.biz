@@ -1,0 +1,202 @@
+{
+  "hubs": [
+    {
+      "entity_id": "hub-free-vpn",
+      "type": "hub",
+      "title": "免费 VPN 与公益代理数据库",
+      "path": "/free-vpn/",
+      "related_providers": [
+        "proton-vpn-free",
+        "cloudflare-warp",
+        "windscribe-free",
+        "tunnelbear-free",
+        "privadovpn-free",
+        "riseupvpn"
+      ],
+      "related_brands": [
+        "gsy",
+        "xiaoming",
+        "breeze"
+      ],
+      "related_knowledge": [
+        "free-vpn-vs-airport",
+        "privacy-and-logs"
+      ]
+    },
+    {
+      "entity_id": "hub-airport",
+      "type": "hub",
+      "title": "商业机场推荐与对比中心",
+      "path": "/airport/",
+      "primary_brand": "gsy",
+      "showcase_brands": [
+        "gsy",
+        "twilight",
+        "flycat",
+        "breeze",
+        "dalaoyun",
+        "xingdaomeng",
+        "sujie",
+        "yinxingren",
+        "u1s1",
+        "weitu",
+        "guangnianti",
+        "kuaili",
+        "ermaoyun",
+        "xiaoming"
+      ],
+      "historical_brands": [
+        "yuzhouyun",
+        "lingdongyun",
+        "langwang",
+        "bianyuan"
+      ],
+      "related_clients": [
+        "clash-verge-rev",
+        "v2rayn",
+        "shadowrocket",
+        "flclash",
+        "hiddify"
+      ]
+    },
+    {
+      "entity_id": "hub-clients",
+      "type": "hub",
+      "title": "六大平台第三方代理客户端库",
+      "path": "/clients/",
+      "platforms": [
+        "Windows",
+        "Android",
+        "iOS",
+        "macOS",
+        "Linux",
+        "OpenWrt"
+      ],
+      "related_clients": [
+        "clash-verge-rev",
+        "v2rayn",
+        "flclash",
+        "clash-nyanpasu",
+        "hiddify",
+        "karing",
+        "clash-mi",
+        "mihomo-party",
+        "v2rayng",
+        "clash-meta-for-android",
+        "nekobox-for-android",
+        "sing-box-official",
+        "shadowrocket",
+        "stash",
+        "quantumult-x",
+        "surge-5",
+        "surge-mac",
+        "streisand",
+        "potatso",
+        "oneclick",
+        "v2raya",
+        "openclash",
+        "passwall2",
+        "nikki",
+        "homeproxy"
+      ],
+      "compatible_brands_both": [
+        "gsy",
+        "twilight",
+        "dalaoyun",
+        "sujie",
+        "jilianyun",
+        "guangnianti",
+        "shandianshu",
+        "yunjiexian",
+        "liulianyun",
+        "shenxing",
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "compatible_brands_third_party_only": [
+        "xiaoming",
+        "kexinyun"
+      ],
+      "custom_only_brands": [
+        "flycat",
+        "yinxingren",
+        "ermaoyun",
+        "wuyou",
+        "firefly",
+        "lingmao",
+        "sogoyun",
+        "shanyue",
+        "quanqiuyun"
+      ]
+    }
+  ],
+  "knowledge_links": [
+    {
+      "article_id": "iepl-vs-iplc",
+      "title": "IEPL 与 IPLC 专线架构解析",
+      "path": "/knowledge/iepl-vs-iplc",
+      "related_brands": [
+        "gsy",
+        "breeze",
+        "xingdaomeng",
+        "u1s1",
+        "weitu",
+        "yifanyun"
+      ]
+    },
+    {
+      "article_id": "vless-vs-trojan",
+      "title": "VLESS、Trojan 与 Hysteria 2 协议对比",
+      "path": "/knowledge/vless-vs-trojan",
+      "related_brands": [
+        "gsy",
+        "xiaoming",
+        "weitu",
+        "yifanyun",
+        "quanqiuyun"
+      ],
+      "related_clients": [
+        "clash-verge-rev",
+        "v2rayn",
+        "sing-box-official",
+        "shadowrocket"
+      ]
+    },
+    {
+      "article_id": "custom-vs-third-party",
+      "title": "机场专属客户端与第三方订阅的区别与风险",
+      "path": "/knowledge/custom-vs-third-party",
+      "related_brands": [
+        "gsy",
+        "flycat",
+        "yinxingren",
+        "kuaili",
+        "xiaoming"
+      ],
+      "related_clients": [
+        "clash-verge-rev",
+        "flclash",
+        "hiddify",
+        "shadowrocket",
+        "nekobox-for-android"
+      ]
+    },
+    {
+      "article_id": "free-vpn-vs-airport",
+      "title": "免费 VPN 与付费机场的本质区别与适用边界",
+      "path": "/knowledge/free-vpn-vs-airport",
+      "related_providers": [
+        "proton-vpn-free",
+        "cloudflare-warp",
+        "windscribe-free",
+        "riseupvpn"
+      ],
+      "related_brands": [
+        "gsy",
+        "xiaoming",
+        "wuyou"
+      ]
+    }
+  ],
+  "last_verified": "2026-12-03"
+}

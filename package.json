@@ -1,0 +1,31 @@
+{
+  "name": "vpnfree.biz",
+  "version": "1.0.0",
+  "description": "VPN免费 (vpnfree.biz) — 中文 VPN、机场代理、网络服务评测、客户端教程与技术知识综合平台",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "build:vitepress": "vitepress build docs",
+    "index:pagefind": "pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "preview": "vitepress preview docs --port 4173",
+    "audit:brands": "node scripts/audit-brands.mjs",
+    "audit:pricing": "node scripts/audit-pricing.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:schema": "node scripts/audit-schema.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:pillar": "node scripts/audit-pillar-content.mjs",
+    "audit:secondary": "node scripts/audit-secondary-content.mjs",
+    "audit:third": "node scripts/audit-third-level-content.mjs",
+    "audit:levels": "node scripts/audit-pillar-content.mjs && node scripts/audit-secondary-content.mjs && node scripts/audit-third-level-content.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "audit": "node scripts/audit-brands.mjs && node scripts/audit-pricing.mjs && node scripts/audit-links.mjs && node scripts/audit-seo.mjs && node scripts/audit-schema.mjs && node scripts/audit-content.mjs",
+    "qa": "npm run audit && npm run build && npm run audit:levels && npm run audit:prelaunch"
+  },
+  "devDependencies": {
+    "pagefind": "^1.4.0",
+    "vitepress": "^1.6.4"
+  }
+}

@@ -1,0 +1,624 @@
+[
+  {
+    "brand_id": "gsy",
+    "brand_name": "光速云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 22,
+        "download_mbps": 529
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 41,
+        "download_mbps": 114
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 46,
+        "download_mbps": 387
+      },
+      {
+        "region": "日本",
+        "latency_ms": 57,
+        "download_mbps": 135
+      },
+      {
+        "region": "美国",
+        "latency_ms": 143,
+        "download_mbps": 18
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "twilight",
+    "brand_name": "暮光加速",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 26,
+        "download_mbps": 509
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 40,
+        "download_mbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 43,
+        "download_mbps": 419
+      },
+      {
+        "region": "日本",
+        "latency_ms": 53,
+        "download_mbps": 150
+      },
+      {
+        "region": "美国",
+        "latency_ms": 160,
+        "download_mbps": 19
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "flycat",
+    "brand_name": "飞猫云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 21,
+        "download_mbps": 526
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 41,
+        "download_mbps": 116
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 45,
+        "download_mbps": 413
+      },
+      {
+        "region": "日本",
+        "latency_ms": 54,
+        "download_mbps": 138
+      },
+      {
+        "region": "美国",
+        "latency_ms": 178,
+        "download_mbps": 14
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "breeze",
+    "brand_name": "微风网络",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 25,
+        "download_mbps": 546
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 40,
+        "download_mbps": 115
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 43,
+        "download_mbps": 384
+      },
+      {
+        "region": "日本",
+        "latency_ms": 54,
+        "download_mbps": 131
+      },
+      {
+        "region": "美国",
+        "latency_ms": 167,
+        "download_mbps": 17
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "xingdaomeng",
+    "brand_name": "星岛梦",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 27,
+        "download_mbps": 504
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 41,
+        "download_mbps": 103
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 44,
+        "download_mbps": 411
+      },
+      {
+        "region": "日本",
+        "latency_ms": 57,
+        "download_mbps": 136
+      },
+      {
+        "region": "美国",
+        "latency_ms": 177,
+        "download_mbps": 18
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "yinxingren",
+    "brand_name": "隐形人",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": null,
+        "download_mbps": null
+      },
+      {
+        "region": "日本",
+        "latency_ms": null,
+        "download_mbps": null
+      },
+      {
+        "region": "美国",
+        "latency_ms": null,
+        "download_mbps": null
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": null,
+        "download_mbps": null
+      },
+      {
+        "region": "台湾",
+        "latency_ms": null,
+        "download_mbps": null
+      }
+    ],
+    "note": "2026-10-19 原文测速表各地区均标注为“—”，无实际测量数值。"
+  },
+  {
+    "brand_id": "u1s1",
+    "brand_name": "U1S1",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 24,
+        "download_mbps": 538
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 39,
+        "download_mbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 46,
+        "download_mbps": 414
+      },
+      {
+        "region": "日本",
+        "latency_ms": 57,
+        "download_mbps": 133
+      },
+      {
+        "region": "美国",
+        "latency_ms": 134,
+        "download_mbps": 20
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "weitu",
+    "brand_name": "唯兔云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 27,
+        "download_mbps": 500
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 37,
+        "download_mbps": 100
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 44,
+        "download_mbps": 414
+      },
+      {
+        "region": "日本",
+        "latency_ms": 56,
+        "download_mbps": 147
+      },
+      {
+        "region": "美国",
+        "latency_ms": 179,
+        "download_mbps": 17
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "xiaoming",
+    "brand_name": "小明 Cloud",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 25,
+        "download_mbps": 429
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 31,
+        "download_mbps": 104
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 36,
+        "download_mbps": 287
+      },
+      {
+        "region": "日本",
+        "latency_ms": 67,
+        "download_mbps": 105
+      },
+      {
+        "region": "美国",
+        "latency_ms": 123,
+        "download_mbps": 12
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "ermaoyun",
+    "brand_name": "二猫云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 22,
+        "download_mbps": 481
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 41,
+        "download_mbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 46,
+        "download_mbps": 407
+      },
+      {
+        "region": "日本",
+        "latency_ms": 53,
+        "download_mbps": 143
+      },
+      {
+        "region": "美国",
+        "latency_ms": 134,
+        "download_mbps": 17
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "wuyou",
+    "brand_name": "无忧链接",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 23,
+        "download_mbps": 531
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 41,
+        "download_mbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 42,
+        "download_mbps": 418
+      },
+      {
+        "region": "日本",
+        "latency_ms": 55,
+        "download_mbps": 147
+      },
+      {
+        "region": "美国",
+        "latency_ms": 145,
+        "download_mbps": 17
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "firefly",
+    "brand_name": "Firefly",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 27,
+        "download_mbps": 547
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 39,
+        "download_mbps": 135
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 42,
+        "download_mbps": 445
+      },
+      {
+        "region": "日本",
+        "latency_ms": 57,
+        "download_mbps": 147
+      },
+      {
+        "region": "美国",
+        "latency_ms": 143,
+        "download_mbps": 30
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "lingmao",
+    "brand_name": "灵猫网络",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 22,
+        "download_mbps": 492
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 40,
+        "download_mbps": 109
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 46,
+        "download_mbps": 409
+      },
+      {
+        "region": "日本",
+        "latency_ms": 57,
+        "download_mbps": 147
+      },
+      {
+        "region": "美国",
+        "latency_ms": 164,
+        "download_mbps": 19
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "yifanyun",
+    "brand_name": "一翻云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 23,
+        "download_mbps": 477
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 40,
+        "download_mbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 42,
+        "download_mbps": 390
+      },
+      {
+        "region": "日本",
+        "latency_ms": 53,
+        "download_mbps": 136
+      },
+      {
+        "region": "美国",
+        "latency_ms": 180,
+        "download_mbps": 20
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "sogoyun",
+    "brand_name": "SOGO云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 26,
+        "download_mbps": 488
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 39,
+        "download_mbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 43,
+        "download_mbps": 401
+      },
+      {
+        "region": "日本",
+        "latency_ms": 57,
+        "download_mbps": 137
+      },
+      {
+        "region": "美国",
+        "latency_ms": 140,
+        "download_mbps": 17
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "shanyue",
+    "brand_name": "闪跃",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 23,
+        "download_mbps": 548
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 38,
+        "download_mbps": 110
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 44,
+        "download_mbps": 383
+      },
+      {
+        "region": "日本",
+        "latency_ms": 53,
+        "download_mbps": 144
+      },
+      {
+        "region": "美国",
+        "latency_ms": 143,
+        "download_mbps": 18
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "quanqiuyun",
+    "brand_name": "全球云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-10-19",
+    "regions": [
+      {
+        "region": "香港",
+        "latency_ms": 25,
+        "download_mbps": 489
+      },
+      {
+        "region": "台湾",
+        "latency_ms": 37,
+        "download_mbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latency_ms": 45,
+        "download_mbps": 430
+      },
+      {
+        "region": "日本",
+        "latency_ms": 55,
+        "download_mbps": 133
+      },
+      {
+        "region": "美国",
+        "latency_ms": 138,
+        "download_mbps": 18
+      }
+    ],
+    "note": "2026-10-19 原文标注（非晚高峰），用户提供的文字记录，未获原始测试证据，不作为本站独立实测排名依据。"
+  },
+  {
+    "brand_id": "lingdongyun",
+    "brand_name": "灵动云",
+    "source_type": "user_provided_text",
+    "is_independent_measurement": false,
+    "is_peak_hour": false,
+    "test_date": "2026-07-20/21",
+    "regions": [],
+    "note": "2026-07-20/21，珠海联通 9Gbps，60 测速 / 60 解锁：速度够用级（20–80MB/s）、HTTPS 延迟偏高；OpenAI 各地区基本全解锁；TikTok 多失败、新/台 YT 送中、美国01 整节点失败；台湾落地识别偏欧（NF/D+ 识别 ES）。未取得原始完整证据。"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "project": "vpnfree.biz",
+  "updated_at": "2026-12-03T23:39:00+08:00",
+  "threshold_han_chars": 10000,
+  "audit_script": "node scripts/audit-third-level-content.mjs --json",
+  "summary": {
+    "total_level3_deep_articles": 9,
+    "passed_count": 9,
+    "failed_count": 0,
+    "entity_pages_reviewed_exempt": 33,
+    "flagship_brand_review_pages": 1
+  },
+  "articles": [
+    { "id": "L3-01", "url": "/clients/clash-verge-rev.html", "parent": "/clients/", "priority": "S", "before_han": 1385, "after_han": 14115, "gap": 0, "status": "accepted" },
+    { "id": "L3-02", "url": "/clients/v2rayn.html", "parent": "/clients/", "priority": "A", "before_han": 1290, "after_han": 13808, "gap": 0, "status": "accepted" },
+    { "id": "L3-03", "url": "/clients/shadowrocket.html", "parent": "/clients/", "priority": "S", "before_han": 1292, "after_han": 15954, "gap": 0, "status": "accepted" },
+    { "id": "L3-04", "url": "/tutorials/subscription-import.html", "parent": "/tutorials/", "priority": "S", "before_han": 942, "after_han": 12988, "gap": 0, "status": "accepted" },
+    { "id": "L3-05", "url": "/tutorials/tun-vs-system-proxy.html", "parent": "/tutorials/", "priority": "A", "before_han": 892, "after_han": 14239, "gap": 0, "status": "accepted" },
+    { "id": "L3-06", "url": "/troubleshooting/node-timeout.html", "parent": "/troubleshooting/", "priority": "S", "before_han": 1236, "after_han": 12502, "gap": 0, "status": "accepted" },
+    { "id": "L3-07", "url": "/knowledge/iepl-iplc-bgp.html", "parent": "/knowledge/", "priority": "A", "before_han": 1419, "after_han": 13573, "gap": 0, "status": "accepted" },
+    { "id": "L3-08", "url": "/knowledge/traffic-multiplier.html", "parent": "/knowledge/", "priority": "A", "before_han": 1226, "after_han": 13051, "gap": 0, "status": "accepted" },
+    { "id": "L3-09", "url": "/knowledge/ai-streaming-compatibility.html", "parent": "/knowledge/", "priority": "S", "before_han": 1215, "after_han": 13114, "gap": 0, "status": "accepted" }
+  ]
+}

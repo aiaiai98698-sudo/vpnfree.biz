@@ -1,0 +1,332 @@
+[
+  {
+    "brand_id": "gsy",
+    "name": "光速云",
+    "affiliate_url": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "affiliate_url_alt": null,
+    "coupon": "AMM",
+    "coupon_note": "新人优惠码 AMM（具体折扣及适用套餐以实际活动为准）；部分套餐半年9折/年付8折/两年75折/三年7折，轻量版与147永久版不打折",
+    "historical_status": "active",
+    "display_order": 1
+  },
+  {
+    "brand_id": "twilight",
+    "name": "暮光加速",
+    "affiliate_url": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+    "affiliate_url_alt": null,
+    "coupon": "muguang5555",
+    "coupon_note": "优惠码 muguang5555（具体折扣及适用范围以官网为准）",
+    "historical_status": "active",
+    "display_order": 2
+  },
+  {
+    "brand_id": "flycat",
+    "name": "飞猫云",
+    "affiliate_url": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+    "affiliate_url_alt": null,
+    "coupon": "flycat888",
+    "coupon_note": "优惠码 flycat888",
+    "historical_status": "active",
+    "display_order": 3
+  },
+  {
+    "brand_id": "breeze",
+    "name": "微风网络",
+    "affiliate_url": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+    "affiliate_url_alt": null,
+    "coupon": "flat888",
+    "coupon_note": "优惠码 flat888",
+    "historical_status": "active",
+    "display_order": 4
+  },
+  {
+    "brand_id": "dalaoyun",
+    "name": "大佬云",
+    "affiliate_url": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+    "affiliate_url_alt": null,
+    "coupon": "dly888",
+    "coupon_note": "优惠码 dly888；季付及以上7折",
+    "historical_status": "active",
+    "display_order": 5
+  },
+  {
+    "brand_id": "xingdaomeng",
+    "name": "星岛梦",
+    "affiliate_url": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+    "affiliate_url_alt": null,
+    "coupon": "nmw888",
+    "coupon_note": "优惠码 nmw888",
+    "historical_status": "active",
+    "display_order": 6
+  },
+  {
+    "brand_id": "sujie",
+    "name": "速界",
+    "affiliate_url": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+    "affiliate_url_alt": null,
+    "coupon": "sss1111",
+    "coupon_note": "优惠码 sss1111",
+    "historical_status": "active",
+    "display_order": 7
+  },
+  {
+    "brand_id": "yinxingren",
+    "name": "隐形人",
+    "affiliate_url": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+    "affiliate_url_alt": null,
+    "coupon": "yxr888 / moon80",
+    "coupon_note": "优惠码候选：yxr888、moon80（后者资料称8折，适用范围未标注）",
+    "historical_status": "active",
+    "display_order": 8
+  },
+  {
+    "brand_id": "u1s1",
+    "name": "U1S1",
+    "affiliate_url": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+    "affiliate_url_alt": null,
+    "coupon": "akaka",
+    "coupon_note": "优惠码 akaka",
+    "historical_status": "active",
+    "display_order": 9
+  },
+  {
+    "brand_id": "weitu",
+    "name": "唯兔云",
+    "affiliate_url": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+    "affiliate_url_alt": null,
+    "coupon": "weitu666",
+    "coupon_note": "优惠码 weitu666",
+    "historical_status": "active",
+    "display_order": 10
+  },
+  {
+    "brand_id": "xiaoming",
+    "name": "小明 Cloud",
+    "affiliate_url": "https://gs.xiaomingtg.com",
+    "affiliate_url_alt": null,
+    "coupon": "xm688",
+    "coupon_note": "优惠码 xm688",
+    "historical_status": "active",
+    "display_order": 14
+  },
+  {
+    "brand_id": "ermaoyun",
+    "name": "二猫云",
+    "affiliate_url": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+    "affiliate_url_alt": null,
+    "coupon": "ermao5555",
+    "coupon_note": "优惠码 ermao5555",
+    "historical_status": "active",
+    "display_order": 13
+  },
+  {
+    "brand_id": "kuaili",
+    "name": "快狸",
+    "affiliate_url": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+    "affiliate_url_alt": null,
+    "coupon": "kl888 / kuaili101",
+    "coupon_note": "kl888（8折）；kuaili101（三年付6折）",
+    "historical_status": "active",
+    "display_order": 12
+  },
+  {
+    "brand_id": "wuyou",
+    "name": "无忧链接",
+    "affiliate_url": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+    "affiliate_url_alt": null,
+    "coupon": "wuyou666",
+    "coupon_note": "优惠码 wuyou666",
+    "historical_status": "active",
+    "display_order": 15
+  },
+  {
+    "brand_id": "firefly",
+    "name": "Firefly",
+    "affiliate_url": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+    "affiliate_url_alt": "https://vip02.fireflyaff.com/#/?code=jTp9wSgZ",
+    "coupon": "firefly",
+    "coupon_note": "优惠码 firefly（8折，年付版不适用）",
+    "historical_status": "active",
+    "display_order": 16
+  },
+  {
+    "brand_id": "yuzhouyun",
+    "name": "宇宙云",
+    "affiliate_url": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+    "affiliate_url_alt": null,
+    "coupon": "YUZHOU553",
+    "coupon_note": "历史资料称新用户8折",
+    "historical_status": "historical",
+    "display_order": 17
+  },
+  {
+    "brand_id": "lingmao",
+    "name": "灵猫网络",
+    "affiliate_url": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+    "affiliate_url_alt": null,
+    "coupon": "lmao888 / lingmao",
+    "coupon_note": "优惠码候选 lmao888、lingmao（后者资料称8折、年付小包不适用）",
+    "historical_status": "active",
+    "display_order": 18
+  },
+  {
+    "brand_id": "jilianyun",
+    "name": "极连云",
+    "affiliate_url": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+    "affiliate_url_alt": null,
+    "coupon": "ji8888",
+    "coupon_note": "优惠码 ji8888",
+    "historical_status": "active",
+    "display_order": 19
+  },
+  {
+    "brand_id": "guangnianti",
+    "name": "光年梯",
+    "affiliate_url": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+    "affiliate_url_alt": null,
+    "coupon": "gnt6666",
+    "coupon_note": "优惠码 gnt6666",
+    "historical_status": "active",
+    "display_order": 11
+  },
+  {
+    "brand_id": "yifanyun",
+    "name": "一翻云",
+    "affiliate_url": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+    "affiliate_url_alt": null,
+    "coupon": "1FLYYUN",
+    "coupon_note": "优惠码 1FLYYUN（9折）",
+    "historical_status": "active",
+    "display_order": 20
+  },
+  {
+    "brand_id": "sogoyun",
+    "name": "SOGO云",
+    "affiliate_url": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+    "affiliate_url_alt": null,
+    "coupon": "SOGO10000 / sss777",
+    "coupon_note": "优惠码候选 SOGO10000、sss777（前者资料称9折、限制未标注）",
+    "historical_status": "active",
+    "display_order": 21
+  },
+  {
+    "brand_id": "kexinyun",
+    "name": "可信云",
+    "affiliate_url": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+    "affiliate_url_alt": null,
+    "coupon": "kkk333",
+    "coupon_note": "优惠码 kkk333",
+    "historical_status": "active",
+    "display_order": 22
+  },
+  {
+    "brand_id": "shanyue",
+    "name": "闪跃",
+    "affiliate_url": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+    "affiliate_url_alt": null,
+    "coupon": "shanyue",
+    "coupon_note": "优惠码 shanyue（8折，仅限闪动/飞跃/瞬移/跃迁，年付版不适用）",
+    "historical_status": "active",
+    "display_order": 23
+  },
+  {
+    "brand_id": "quanqiuyun",
+    "name": "全球云",
+    "affiliate_url": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+    "affiliate_url_alt": null,
+    "coupon": "qq88 / qqy7777",
+    "coupon_note": "优惠码候选 qq88、qqy7777（前者资料称8折、限制未标注）",
+    "historical_status": "active",
+    "display_order": 24
+  },
+  {
+    "brand_id": "shandianshu",
+    "name": "闪电鼠",
+    "affiliate_url": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+    "affiliate_url_alt": null,
+    "coupon": "sd88",
+    "coupon_note": "优惠码 sd88；季付及以上7折",
+    "historical_status": "active",
+    "display_order": 25
+  },
+  {
+    "brand_id": "yunjiexian",
+    "name": "云界线",
+    "affiliate_url": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+    "affiliate_url_alt": "https://qwerty.yunjiexianaff.com/?code=HBaZ91c6",
+    "coupon": "yjx888",
+    "coupon_note": "优惠码 yjx888；季付及以上7折",
+    "historical_status": "active",
+    "display_order": 26
+  },
+  {
+    "brand_id": "liulianyun",
+    "name": "榴莲云",
+    "affiliate_url": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+    "affiliate_url_alt": null,
+    "coupon": "ll88",
+    "coupon_note": "优惠码 ll88；季付及以上7折",
+    "historical_status": "active",
+    "display_order": 27
+  },
+  {
+    "brand_id": "shenxing",
+    "name": "神行加速",
+    "affiliate_url": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+    "affiliate_url_alt": null,
+    "coupon": "xs0077",
+    "coupon_note": "优惠码 xs0077；新用户7折",
+    "historical_status": "active",
+    "display_order": 28
+  },
+  {
+    "brand_id": "huanqiuti",
+    "name": "环球梯",
+    "affiliate_url": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+    "affiliate_url_alt": null,
+    "coupon": "HQ66",
+    "coupon_note": "优惠码 HQ66；季付及以上7折",
+    "historical_status": "active",
+    "display_order": 29
+  },
+  {
+    "brand_id": "tiziyun",
+    "name": "梯子云",
+    "affiliate_url": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+    "affiliate_url_alt": null,
+    "coupon": "tiziyun",
+    "coupon_note": "优惠码 tiziyun",
+    "historical_status": "active",
+    "display_order": 30
+  },
+  {
+    "brand_id": "lingdongyun",
+    "name": "灵动云",
+    "affiliate_url": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+    "affiliate_url_alt": null,
+    "coupon": null,
+    "coupon_note": "未提供优惠码",
+    "historical_status": "historical",
+    "display_order": 31
+  },
+  {
+    "brand_id": "langwang",
+    "name": "浪网",
+    "affiliate_url": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+    "affiliate_url_alt": null,
+    "coupon": null,
+    "coupon_note": "未提供优惠码",
+    "historical_status": "historical",
+    "display_order": 32
+  },
+  {
+    "brand_id": "bianyuan",
+    "name": "边缘节点",
+    "affiliate_url": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+    "affiliate_url_alt": null,
+    "coupon": "TH888",
+    "coupon_note": "历史优惠码 TH888（8折）",
+    "historical_status": "historical",
+    "display_order": 33
+  }
+]

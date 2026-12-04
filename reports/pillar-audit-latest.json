@@ -1,0 +1,72 @@
+[
+  {
+    "url": "/free-vpn/",
+    "htmlPath": "free-vpn/index.html",
+    "name": "免费 VPN 完整指南",
+    "priority": "S",
+    "hanCount": 13471,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/airport/",
+    "htmlPath": "airport/index.html",
+    "name": "机场推荐完整指南",
+    "priority": "S",
+    "hanCount": 12621,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/brands/",
+    "htmlPath": "brands/index.html",
+    "name": "33 家机场品牌数据库",
+    "priority": "S",
+    "hanCount": 10670,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/pricing/",
+    "htmlPath": "pricing/index.html",
+    "name": "机场套餐价格比较",
+    "priority": "A",
+    "hanCount": 12240,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/clients/",
+    "htmlPath": "clients/index.html",
+    "name": "2026 代理客户端大全",
+    "priority": "A",
+    "hanCount": 12670,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/tutorials/",
+    "htmlPath": "tutorials/index.html",
+    "name": "教程与诊断中心",
+    "priority": "A",
+    "hanCount": 12612,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  },
+  {
+    "url": "/knowledge/",
+    "htmlPath": "knowledge/index.html",
+    "name": "网络技术知识库",
+    "priority": "B",
+    "hanCount": 12505,
+    "hasPillarMarker": true,
+    "gap": 0,
+    "passed": true
+  }
+]

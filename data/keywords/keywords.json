@@ -1,0 +1,182 @@
+[
+  {
+    "category_id": "cat-01-free-vpn",
+    "category_name": "免费 VPN 与公益工具",
+    "priority": "P0",
+    "priority_source": "战略估计",
+    "target_page": "/free-vpn/",
+    "keywords": [
+      "免费VPN",
+      "永久免费VPN",
+      "电脑免费VPN",
+      "手机免费VPN",
+      "Proton VPN 免费版",
+      "Cloudflare WARP"
+    ]
+  },
+  {
+    "category_id": "cat-02-airport-hub",
+    "category_name": "综合机场推荐总榜",
+    "priority": "P0",
+    "priority_source": "战略估计",
+    "target_page": "/airport/",
+    "keywords": [
+      "机场推荐",
+      "好用的机场",
+      "稳定机场推荐",
+      "2026机场推荐",
+      "光速云"
+    ]
+  },
+  {
+    "category_id": "cat-03-budget-pricing",
+    "category_name": "性价比与计费分层",
+    "priority": "P0",
+    "priority_source": "战略估计",
+    "target_page": "/pricing/",
+    "keywords": [
+      "平价机场",
+      "年付机场",
+      "10元以下机场",
+      "大流量机场",
+      "不限时流量机场",
+      "一次性流量包"
+    ]
+  },
+  {
+    "category_id": "cat-04-protocols-routes",
+    "category_name": "专线架构与协议知识",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/knowledge/iepl-vs-iplc",
+    "keywords": [
+      "IEPL专线机场",
+      "IPLC专线机场",
+      "VLESS机场",
+      "Trojan机场",
+      "Hysteria 2机场"
+    ]
+  },
+  {
+    "category_id": "cat-05-clients-overview",
+    "category_name": "代理客户端下载与兼容",
+    "priority": "P0",
+    "priority_source": "战略估计",
+    "target_page": "/clients/",
+    "keywords": [
+      "Clash机场推荐",
+      "第三方代理客户端",
+      "自研客户端机场",
+      "订阅链接转换"
+    ]
+  },
+  {
+    "category_id": "cat-06-desktop-clients",
+    "category_name": "Windows / macOS 客户端",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/clients/windows",
+    "keywords": [
+      "Clash Verge Rev下载",
+      "v2rayN下载",
+      "Windows机场客户端",
+      "macOS代理软件",
+      "Surge Mac"
+    ]
+  },
+  {
+    "category_id": "cat-07-mobile-clients",
+    "category_name": "Android / iOS 客户端",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/clients/ios",
+    "keywords": [
+      "v2rayNG下载",
+      "Shadowrocket小火箭",
+      "Stash",
+      "Quantumult X",
+      "NekoBox安全警告"
+    ]
+  },
+  {
+    "category_id": "cat-08-router-linux",
+    "category_name": "Linux 与 OpenWrt 软路由",
+    "priority": "P2",
+    "priority_source": "战略估计",
+    "target_page": "/clients/openwrt",
+    "keywords": [
+      "Linux代理客户端",
+      "OpenWrt代理插件",
+      "OpenClash",
+      "PassWall2",
+      "Nikki OpenWrt 24.10",
+      "HomeProxy"
+    ]
+  },
+  {
+    "category_id": "cat-09-ai-office",
+    "category_name": "AI 工具与跨境办公",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/airport/ai-tools",
+    "keywords": [
+      "ChatGPT可用机场",
+      "Claude节点推荐",
+      "Gemini解锁机场",
+      "AI办公专线"
+    ]
+  },
+  {
+    "category_id": "cat-10-streaming-tiktok",
+    "category_name": "流媒体与 TikTok 解锁",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/airport/streaming",
+    "keywords": [
+      "Netflix解锁机场",
+      "Disney+解锁",
+      "TikTok直播节点",
+      "跨境电商专线"
+    ]
+  },
+  {
+    "category_id": "cat-11-network-tools",
+    "category_name": "测速、工具与排障",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/tools/",
+    "keywords": [
+      "机场测速口径说明",
+      "晚高峰丢包",
+      "DNS泄漏检测",
+      "节点连不上排查"
+    ]
+  },
+  {
+    "category_id": "cat-12-comparisons-risk",
+    "category_name": "品牌对比与避坑指南",
+    "priority": "P1",
+    "priority_source": "战略估计",
+    "target_page": "/comparisons/",
+    "keywords": [
+      "免费VPN与付费机场区别",
+      "专属客户端与第三方订阅区别",
+      "机场跑路风险识别",
+      "光速云评测"
+    ]
+  },
+  {
+    "category_id": "cat-13-historical-archive",
+    "category_name": "历史档案与核实记录",
+    "priority": "P2",
+    "priority_source": "战略估计",
+    "target_page": "/risk/",
+    "keywords": [
+      "历史机场档案",
+      "灵动云",
+      "浪网",
+      "边缘节点",
+      "宇宙云"
+    ]
+  }
+]

@@ -1,0 +1,179 @@
+/* vpnfree.biz — 原创简白科技编辑风 + Dark Network Observatory 双视觉体系 */
+:root {
+  --vp-font-family-base: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* 品牌色彩系统 */
+  --vf-navy: #0F172A;
+  --vf-navy-soft: #1E293B;
+  --vf-blue: #2563EB;
+  --vf-blue-hover: #1D4ED8;
+  --vf-blue-tint: #EFF6FF;
+  --vf-bg: #FFFFFF;
+  --vf-bg-soft: #F8FAFC;
+  --vf-border: #E2E8F0;
+  --vf-text: #0F172A;
+  --vf-text-muted: #475569;
+  --vf-green: #10B981;
+  --vf-green-bg: #ECFDF5;
+  --vf-orange: #F59E0B;
+  --vf-orange-bg: #FFFBEB;
+  --vf-red: #EF4444;
+  --vf-red-bg: #FEF2F2;
+
+  /* Dark Network Observatory 实验室色板 */
+  --vf-lab-bg: #0B1120;
+  --vf-lab-card: #111827;
+  --vf-lab-border: #1F2937;
+  --vf-lab-text: #F1F5F9;
+  --vf-lab-muted: #94A3B8;
+
+  /* VitePress 覆盖 */
+  --vp-c-brand-1: var(--vf-blue);
+  --vp-c-brand-2: var(--vf-blue-hover);
+  --vp-c-brand-3: var(--vf-navy);
+  --vp-c-brand-soft: var(--vf-blue-tint);
+  --vp-c-bg: var(--vf-bg);
+  --vp-c-bg-alt: var(--vf-bg-soft);
+  --vp-c-border: var(--vf-border);
+  --vp-c-divider: var(--vf-border);
+  --vp-layout-max-width: 1360px;
+}
+
+/* 简白编辑风基础排版 */
+.vp-doc {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--vf-text);
+}
+
+.vp-doc h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--vf-navy);
+  margin-bottom: 1rem;
+}
+
+.vp-doc h2 {
+  font-size: 1.375rem;
+  font-weight: 650;
+  color: var(--vf-navy);
+  border-top: 1px solid var(--vf-border);
+  padding-top: 1.5rem;
+  margin-top: 2.25rem;
+}
+
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.vp-doc th {
+  background: var(--vf-bg-soft);
+  color: var(--vf-navy);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.vp-doc td, .vp-doc th {
+  border: 1px solid var(--vf-border);
+  padding: 0.6rem 0.85rem;
+}
+
+/* 状态徽章 */
+.vf-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.vf-badge-green { background: var(--vf-green-bg); color: #065F46; border: 1px solid #A7F3D0; }
+.vf-badge-blue { background: var(--vf-blue-tint); color: #1E40AF; border: 1px solid #BFDBFE; }
+.vf-badge-orange { background: var(--vf-orange-bg); color: #92400E; border: 1px solid #FDE68A; }
+.vf-badge-red { background: var(--vf-red-bg); color: #991B1B; border: 1px solid #FECACA; }
+.vf-badge-gray { background: #F1F5F9; color: #334155; border: 1px solid #CBD5E1; }
+
+/* 卡片系统 */
+.vf-card {
+  background: var(--vf-bg);
+  border: 1px solid var(--vf-border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.vf-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+/* Dark Network Observatory 实验室容器 */
+.vf-lab-panel {
+  background: var(--vf-lab-bg);
+  color: var(--vf-lab-text);
+  border: 1px solid var(--vf-lab-border);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+  font-family: var(--vp-font-family-base);
+}
+.vf-lab-panel .vf-mono {
+  font-family: var(--vp-font-family-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 面包屑 */
+.vf-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: var(--vf-text-muted);
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--vf-border);
+}
+.vf-breadcrumb a {
+  color: var(--vf-text-muted);
+  text-decoration: none;
+}
+.vf-breadcrumb a:hover {
+  color: var(--vf-blue);
+}
+
+/* 推广透明度提示条 */
+.vf-disclosure-bar {
+  background: var(--vf-bg-soft);
+  border: 1px solid var(--vf-border);
+  border-left: 3px solid var(--vf-blue);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  color: var(--vf-text-muted);
+  margin: 1rem 0;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .vp-doc h1 { font-size: 1.55rem; }
+  .vp-doc h2 { font-size: 1.2rem; }
+  .vf-lab-panel { padding: 1rem; }
+}
+
+/* 顶部导航头像圆角 */
+.VPNavBarTitle .logo {
+  border-radius: 50%;
+  object-fit: cover;
+  width: 28px;
+  height: 28px;
+}

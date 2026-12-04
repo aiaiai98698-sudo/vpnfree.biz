@@ -1,0 +1,262 @@
+[
+  {
+    "history_id": "hist-breeze-old-summary",
+    "brand_id": "breeze",
+    "brand_name": "微风网络",
+    "record_type": "summary_conflict",
+    "recorded_period": "旧摘要记录",
+    "summary": "旧摘要记载“7元/月、50GB”，与当前详细套餐表（清风年付 ¥137/年、100GB/月，折合约 ¥11.42/月；乘风月付 ¥27/200GB）存在差异。",
+    "historical_prices": [
+      {
+        "plan_name": "旧摘要入门档",
+        "billing_cycle": "月付/年付折算口径未明",
+        "actual_price": 7,
+        "traffic_gb": 50,
+        "traffic_cycle": "每月"
+      }
+    ],
+    "resolution": "以详细套餐表（清风 ¥137/年、乘风 ¥27/月）为当前参考，旧摘要作为历史记录保留。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-yinxingren-old-summary",
+    "brand_id": "yinxingren",
+    "brand_name": "隐形人",
+    "record_type": "summary_and_coupon_conflict",
+    "recorded_period": "旧摘要记录",
+    "summary": "旧摘要记载“100GB/月”，与详细套餐表（隐形人 白银纪元 月付 ¥24/144GB、年付 ¥109/80GB每月）不同；优惠码存在 yxr888 与 moon80（8折）两个候选。",
+    "historical_prices": [
+      {
+        "plan_name": "旧摘要流量口径",
+        "billing_cycle": "月付",
+        "actual_price": null,
+        "traffic_gb": 100,
+        "traffic_cycle": "每月"
+      }
+    ],
+    "resolution": "以详细套餐表（144GB/月、年付80GB/月）为准，优惠码保留双候选并标注待核实。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-lingmao-old-summary",
+    "brand_id": "lingmao",
+    "brand_name": "灵猫网络",
+    "record_type": "summary_and_coupon_conflict",
+    "recorded_period": "旧摘要记录",
+    "summary": "旧摘要记载“19元/月”，与详细套餐表（灵猫·月付Small ¥25/150GB、年付小包 ¥85/年 45GB/月）不同；优惠码存在 lmao888 与 lingmao（8折、年付小包不适用）两个候选。",
+    "historical_prices": [
+      {
+        "plan_name": "旧摘要入门档",
+        "billing_cycle": "月付",
+        "actual_price": 19,
+        "traffic_gb": null,
+        "traffic_cycle": "每月"
+      }
+    ],
+    "resolution": "以详细套餐表（月付Small ¥25/150GB）为准，旧摘要 19元/月 作为历史记录保留。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-u1s1-old-onetime",
+    "brand_id": "u1s1",
+    "brand_name": "U1S1",
+    "record_type": "unverified_plan_conflict",
+    "recorded_period": "旧介绍文",
+    "summary": "旧介绍文提及“1000GB 一次性套餐”，但当前详细套餐表无对应记录。",
+    "historical_prices": [
+      {
+        "plan_name": "旧文提及1000GB一次性包",
+        "billing_cycle": "一次性付费",
+        "actual_price": null,
+        "traffic_gb": 1000,
+        "traffic_cycle": "一次性"
+      }
+    ],
+    "resolution": "暂不作为在售套餐展示，保留于历史复核记录。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-firefly-2026-08-09",
+    "brand_id": "firefly",
+    "brand_name": "Firefly",
+    "record_type": "historical_billing_cycles",
+    "recorded_period": "2026-08-09",
+    "summary": "2026-08-09 历史资料记录了 Lite/Plus/Blaze/Nova 的季付、半年付、年付、两年付、三年付共 20 档历史周期价格，以及备用推广入口 B（https://vip02.fireflyaff.com/#/?code=jTp9wSgZ）与季9折/半年85折/年8折等历史折扣口径。",
+    "historical_prices": [
+      {
+        "plan_name": "Firefly Lite",
+        "billing_cycle": "季付",
+        "actual_price": 67,
+        "traffic_gb": 150,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "Firefly Lite",
+        "billing_cycle": "半年付",
+        "actual_price": 127,
+        "traffic_gb": 150,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "Firefly Lite",
+        "billing_cycle": "年付",
+        "actual_price": 240,
+        "traffic_gb": 150,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "Firefly Lite",
+        "billing_cycle": "两年付",
+        "actual_price": 420,
+        "traffic_gb": 150,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "Firefly Lite",
+        "billing_cycle": "三年付",
+        "actual_price": 540,
+        "traffic_gb": 150,
+        "traffic_cycle": "每月"
+      }
+    ],
+    "resolution": "保留为 2026-08-09 历史来源记录，不视为当前在售周期；当前以正文 6 档套餐表为准。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-yuzhouyun-archive",
+    "brand_id": "yuzhouyun",
+    "brand_name": "宇宙云",
+    "record_type": "historical_brand_archive",
+    "recorded_period": "较早期资料",
+    "summary": "宇宙云档案状态为 historical，现存资料仅记载 ¥96/年起、VLESS、60+节点及三网优化，缺少月流量、完整套餐表与客户端政策。",
+    "historical_prices": [
+      {
+        "plan_name": "宇宙云历史起步价",
+        "billing_cycle": "年付",
+        "actual_price": 96,
+        "traffic_gb": null,
+        "traffic_cycle": "待核实"
+      }
+    ],
+    "resolution": "不以历史起价参与当前价格排行榜，仅作历史档案保留。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-lingdongyun-archive",
+    "brand_id": "lingdongyun",
+    "brand_name": "灵动云",
+    "record_type": "historical_brand_archive",
+    "recorded_period": "2026-08-09",
+    "summary": "灵动云为 2026-08-09 历史品牌档案（historical），记录 29 档多周期与一次性/定制套餐，及 2026-07-20/21 珠海联通 9Gbps 历史第三方测试摘要。",
+    "historical_prices": [
+      {
+        "plan_name": "灵动·拂风",
+        "billing_cycle": "月付",
+        "actual_price": 20,
+        "traffic_gb": 100,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "灵动·穿云",
+        "billing_cycle": "年付",
+        "actual_price": 99,
+        "traffic_gb": 70,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "灵动·闲云（小流量包）",
+        "billing_cycle": "一次性付费",
+        "actual_price": 199,
+        "traffic_gb": 150,
+        "traffic_cycle": "一次性"
+      }
+    ],
+    "resolution": "标记为 historical，历史推广入口、价格及服务状态不得默认当前有效。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-langwang-archive",
+    "brand_id": "langwang",
+    "brand_name": "浪网",
+    "record_type": "historical_brand_archive",
+    "recorded_period": "2026-08-09",
+    "summary": "浪网为 2026-08-09 历史品牌档案（historical），记录入门/进阶/高端/商业多周期与一次性/定制套餐（共29档），入门档流量原文带遮挡标记。",
+    "historical_prices": [
+      {
+        "plan_name": "浪网 入门",
+        "billing_cycle": "月付",
+        "actual_price": 30,
+        "traffic_gb": null,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "浪网 年付标准",
+        "billing_cycle": "年付",
+        "actual_price": 119,
+        "traffic_gb": 80,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "浪网 小流量包",
+        "billing_cycle": "一次性付费",
+        "actual_price": 239,
+        "traffic_gb": 180,
+        "traffic_cycle": "一次性"
+      }
+    ],
+    "resolution": "标记为 historical，入门档缺失流量不作猜测，历史入口与价格不默认当前有效。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-bianyuan-archive",
+    "brand_id": "bianyuan",
+    "brand_name": "边缘节点",
+    "record_type": "historical_brand_archive",
+    "recorded_period": "2026-08-09",
+    "summary": "边缘节点为 2026-08-09 历史品牌档案（historical），记录限时月付 ¥15/72G、限时年付 ¥108/45G 及极界系列多周期共 18 档套餐。",
+    "historical_prices": [
+      {
+        "plan_name": "限时月付",
+        "billing_cycle": "月付",
+        "actual_price": 15,
+        "traffic_gb": 72,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "限时年付",
+        "billing_cycle": "年付",
+        "actual_price": 108,
+        "traffic_gb": 45,
+        "traffic_cycle": "每月"
+      },
+      {
+        "plan_name": "极界·标准",
+        "billing_cycle": "月付",
+        "actual_price": 25,
+        "traffic_gb": 120,
+        "traffic_cycle": "每月"
+      }
+    ],
+    "resolution": "标记为 historical，历史推广入口、优惠码 TH888 及价格不默认当前有效。",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "history_id": "hist-kuaili-url-and-annual",
+    "brand_id": "kuaili",
+    "brand_name": "快狸",
+    "record_type": "url_fix_and_missing_cycle",
+    "recorded_period": "原始新增资料",
+    "summary": "原始注册链接含重复前缀 https://https://work.kuailicloud.cc/#/?code=AiqyM8oG，已修正为 https://work.kuailicloud.cc/#/?code=AiqyM8oG；年付 ¥120/30GB 原文未注明重置周期。",
+    "historical_prices": [
+      {
+        "plan_name": "年付30GB档",
+        "billing_cycle": "年付",
+        "actual_price": 120,
+        "traffic_gb": 30,
+        "traffic_cycle": "待核实"
+      }
+    ],
+    "resolution": "保留修正说明并保留年付重置周期为待核实，不擅自补全为每月或全年总流量。",
+    "last_verified": "2026-12-03"
+  }
+]

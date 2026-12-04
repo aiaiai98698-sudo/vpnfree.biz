@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/search
+Disallow: /tools/search.html
+
+Sitemap: https://vpnfree.biz/sitemap.xml

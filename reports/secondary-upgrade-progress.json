@@ -1,0 +1,30 @@
+{
+  "project": "vpnfree.biz",
+  "updated_at": "2026-12-03T23:30:00+08:00",
+  "threshold_han_chars": 10000,
+  "audit_script": "node scripts/audit-secondary-content.mjs --json",
+  "summary": {
+    "total_topic_hubs": 17,
+    "passed_count": 17,
+    "failed_count": 0
+  },
+  "topics": [
+    { "url": "/free-vpn/recommendations-2026.html", "parent": "/free-vpn/", "priority": "S", "before_han": 1281, "after_han": 12452, "gap": 0, "status": "已通过验收" },
+    { "url": "/free-vpn/vpn-vs-airport.html", "parent": "/free-vpn/", "priority": "S", "before_han": 1172, "after_han": 14331, "gap": 0, "status": "已通过验收" },
+    { "url": "/reviews/gsy.html", "parent": "/airport/", "priority": "S", "before_han": 1793, "after_han": 12563, "gap": 0, "status": "已通过验收" },
+    { "url": "/comparisons/", "parent": "/airport/", "priority": "S", "before_han": 212, "after_han": 12468, "gap": 0, "status": "已通过验收" },
+    { "url": "/free-vpn/security-privacy-risks.html", "parent": "/free-vpn/", "priority": "A", "before_han": 1551, "after_han": 12134, "gap": 0, "status": "已通过验收" },
+    { "url": "/free-vpn/free-vs-paid.html", "parent": "/free-vpn/", "priority": "A", "before_han": 1014, "after_han": 12009, "gap": 0, "status": "已通过验收" },
+    { "url": "/free-vpn/platforms.html", "parent": "/free-vpn/", "priority": "A", "before_han": 1276, "after_han": 12734, "gap": 0, "status": "已通过验收" },
+    { "url": "/pricing/gsy.html", "parent": "/pricing/", "priority": "A", "before_han": 205, "after_han": 12128, "gap": 0, "status": "已通过验收" },
+    { "url": "/risk/", "parent": "/airport/", "priority": "A", "before_han": 1858, "after_han": 12194, "gap": 0, "status": "已通过验收" },
+    { "url": "/troubleshooting/", "parent": "/tutorials/", "priority": "A", "before_han": 480, "after_han": 12156, "gap": 0, "status": "已通过验收" },
+    { "url": "/network/", "parent": "/knowledge/", "priority": "A", "before_han": 1083, "after_han": 14300, "gap": 0, "status": "已通过验收" },
+    { "url": "/clients/windows.html", "parent": "/clients/", "priority": "A", "before_han": 1371, "after_han": 12395, "gap": 0, "status": "已通过验收" },
+    { "url": "/clients/android.html", "parent": "/clients/", "priority": "A", "before_han": 917, "after_han": 12259, "gap": 0, "status": "已通过验收" },
+    { "url": "/clients/ios.html", "parent": "/clients/", "priority": "A", "before_han": 865, "after_han": 12348, "gap": 0, "status": "已通过验收" },
+    { "url": "/clients/macos.html", "parent": "/clients/", "priority": "B", "before_han": 752, "after_han": 12054, "gap": 0, "status": "已通过验收" },
+    { "url": "/clients/linux.html", "parent": "/clients/", "priority": "B", "before_han": 663, "after_han": 12108, "gap": 0, "status": "已通过验收" },
+    { "url": "/clients/openwrt.html", "parent": "/clients/", "priority": "B", "before_han": 836, "after_han": 12194, "gap": 0, "status": "已通过验收" }
+  ]
+}

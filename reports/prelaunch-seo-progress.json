@@ -1,0 +1,30 @@
+{
+  "project": "vpnfree.biz",
+  "formal_domain": "https://vpnfree.biz",
+  "stage": "local-pass",
+  "updated_at": "2026-12-04T11:58:00+08:00",
+  "local_checks": {
+    "npm_run_qa": "passed",
+    "html_pages": 92,
+    "sitemap_urls": 90,
+    "pagefind_indexed_pages": 90,
+    "pagefind_indexed_words": 80952,
+    "pillar_pages_10k": "7/7 passed",
+    "secondary_topics_10k": "17/17 passed",
+    "third_level_articles_10k": "9/9 passed",
+    "homepage_prose_han": 10065
+  },
+  "online_status": {
+    "deployment": "awaiting-deployment",
+    "https_verified": "not-run",
+    "google_search_console": "awaiting-verification",
+    "bing_webmaster_tools": "awaiting-verification",
+    "baidu_ziyuan": "awaiting-verification",
+    "shenma_zhanzhang": "awaiting-verification"
+  },
+  "next_actions": [
+    "将 docs/.vitepress/dist/ 全部产物上传至 Apache 站点根目录并确认 HTTPS 正常",
+    "线上抽检 /、/sitemap.xml、/robots.txt、/404.html 的实际 HTTP 状态码",
+    "在 Google Search Console、Bing Webmaster Tools、百度/神马站长平台完成所有权验证并提交 https://vpnfree.biz/sitemap.xml"
+  ]
+}

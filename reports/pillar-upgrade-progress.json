@@ -1,0 +1,78 @@
+{
+  "project": "vpnfree.biz",
+  "updated_at": "2026-12-03T23:06:00+08:00",
+  "threshold_han_chars": 10000,
+  "audit_script": "node scripts/audit-pillar-content.mjs --json",
+  "pillars": [
+    {
+      "url": "/free-vpn/",
+      "file": "docs/free-vpn/index.md",
+      "priority": "S",
+      "exempt": false,
+      "before_han_chars": 1878,
+      "after_han_chars": 13471,
+      "gap": 0,
+      "status": "已验收"
+    },
+    {
+      "url": "/airport/",
+      "file": "docs/airport/index.md",
+      "priority": "S",
+      "exempt": false,
+      "before_han_chars": 320,
+      "after_han_chars": 12621,
+      "gap": 0,
+      "status": "已验收"
+    },
+    {
+      "url": "/brands/",
+      "file": "docs/brands/index.md",
+      "priority": "S",
+      "exempt": false,
+      "before_han_chars": 3150,
+      "after_han_chars": 10670,
+      "gap": 0,
+      "status": "已验收"
+    },
+    {
+      "url": "/pricing/",
+      "file": "docs/pricing/index.md",
+      "priority": "A",
+      "exempt": false,
+      "before_han_chars": 261,
+      "after_han_chars": 12240,
+      "gap": 0,
+      "status": "已验收"
+    },
+    {
+      "url": "/clients/",
+      "file": "docs/clients/index.md",
+      "priority": "A",
+      "exempt": false,
+      "before_han_chars": 950,
+      "after_han_chars": 12670,
+      "gap": 0,
+      "status": "已验收"
+    },
+    {
+      "url": "/tutorials/",
+      "file": "docs/tutorials/index.md",
+      "priority": "A",
+      "exempt": false,
+      "before_han_chars": 582,
+      "after_han_chars": 12612,
+      "gap": 0,
+      "status": "已验收"
+    },
+    {
+      "url": "/knowledge/",
+      "file": "docs/knowledge/index.md",
+      "priority": "B",
+      "exempt": false,
+      "before_han_chars": 950,
+      "after_han_chars": 12505,
+      "gap": 0,
+      "status": "已验收"
+    }
+  ]
+}
